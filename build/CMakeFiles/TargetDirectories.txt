@@ -1,0 +1,5 @@
+/Users/hayden/Downloads/HomeworkTracker/build/CMakeFiles/HomeworkTracker.dir
+/Users/hayden/Downloads/HomeworkTracker/build/CMakeFiles/test_Task.dir
+/Users/hayden/Downloads/HomeworkTracker/build/CMakeFiles/test_TaskManager.dir
+/Users/hayden/Downloads/HomeworkTracker/build/CMakeFiles/edit_cache.dir
+/Users/hayden/Downloads/HomeworkTracker/build/CMakeFiles/rebuild_cache.dir

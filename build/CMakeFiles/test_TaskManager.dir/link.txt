@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_TaskManager.dir/tests/test_TaskManager.cpp.o CMakeFiles/test_TaskManager.dir/src/Task.cpp.o CMakeFiles/test_TaskManager.dir/src/TaskManager.cpp.o -o test_TaskManager
