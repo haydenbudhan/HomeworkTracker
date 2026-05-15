@@ -32,20 +32,10 @@ cmake --build .
 ```
 
 ## Project Structure
-HomeworkTracker/
-├── include/
-│   ├── Task.h
-│   ├── TaskManager.h
-│   └── MainWindow.h
-├── src/
-│   ├── Task.cpp
-│   ├── TaskManager.cpp
-│   ├── MainWindow.cpp
-│   └── main.cpp
-├── tests/
-│   ├── test_Task.cpp
-│   └── test_TaskManager.cpp
-└── CMakeLists.txt
+- `include/` — header files (Task.h, TaskManager.h, MainWindow.h)
+- `src/` — source files (Task.cpp, TaskManager.cpp, MainWindow.cpp, main.cpp)
+- `tests/` — test files (test_Task.cpp, test_TaskManager.cpp)
+- `CMakeLists.txt` — build configuration
 
 ## Data Structures Used
 - **vector** — stores the full task list
